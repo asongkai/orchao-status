@@ -1,13 +1,9 @@
 {
-  "updatedAt": "2026-12-28T20:59:45.697Z",
+  "updatedAt": "2026-12-29T03:35:21.944Z",
   "services": {
     "web": {
       "current": "operational",
       "history": [
-        {
-          "date": "2026-09-30",
-          "state": "operational"
-        },
         {
           "date": "2026-10-01",
           "state": "operational"
@@ -363,11 +359,15 @@
         {
           "date": "2026-12-28",
           "state": "operational"
+        },
+        {
+          "date": "2026-12-29",
+          "state": "operational"
         }
       ],
       "lastCheck": {
-        "at": "2026-12-28T20:59:45.697Z",
-        "ms": 1254,
+        "at": "2026-12-29T03:35:21.944Z",
+        "ms": 1815,
         "code": 200
       },
       "lastRawState": "operational"
@@ -376,10 +376,6 @@
       "current": "operational",
       "history": [
         {
-          "date": "2026-09-30",
-          "state": "operational"
-        },
-        {
           "date": "2026-10-01",
           "state": "operational"
         },
@@ -734,11 +730,15 @@
         {
           "date": "2026-12-28",
           "state": "operational"
+        },
+        {
+          "date": "2026-12-29",
+          "state": "operational"
         }
       ],
       "lastCheck": {
-        "at": "2026-12-28T20:59:45.697Z",
-        "ms": 894,
+        "at": "2026-12-29T03:35:21.944Z",
+        "ms": 936,
         "code": 200
       },
       "lastRawState": "operational"
