@@ -1,13 +1,9 @@
 {
-  "updatedAt": "2026-12-29T19:05:42.548Z",
+  "updatedAt": "2026-12-30T00:29:56.802Z",
   "services": {
     "web": {
       "current": "operational",
       "history": [
-        {
-          "date": "2026-10-01",
-          "state": "operational"
-        },
         {
           "date": "2026-10-02",
           "state": "outage"
@@ -363,11 +359,15 @@
         {
           "date": "2026-12-29",
           "state": "operational"
+        },
+        {
+          "date": "2026-12-30",
+          "state": "operational"
         }
       ],
       "lastCheck": {
-        "at": "2026-12-29T19:05:42.548Z",
-        "ms": 1251,
+        "at": "2026-12-30T00:29:56.802Z",
+        "ms": 1370,
         "code": 200
       },
       "lastRawState": "operational"
@@ -376,10 +376,6 @@
       "current": "operational",
       "history": [
         {
-          "date": "2026-10-01",
-          "state": "operational"
-        },
-        {
           "date": "2026-10-02",
           "state": "outage"
         },
@@ -734,11 +730,15 @@
         {
           "date": "2026-12-29",
           "state": "operational"
+        },
+        {
+          "date": "2026-12-30",
+          "state": "operational"
         }
       ],
       "lastCheck": {
-        "at": "2026-12-29T19:05:42.548Z",
-        "ms": 854,
+        "at": "2026-12-30T00:29:56.802Z",
+        "ms": 734,
         "code": 200
       },
       "lastRawState": "operational"
